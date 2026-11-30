@@ -9,7 +9,7 @@
 ---
 
 ## 🚀 Live Demo  
-👉 (Add your deployed link here – Vercel / Netlify)  
+👉 (https://tenue-style.vercel.app/)
 
 ---
 
