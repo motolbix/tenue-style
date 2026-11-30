@@ -9,12 +9,12 @@
 ---
 
 ## 🚀 Live Demo  
-👉 (https://tenue-style.vercel.app/)
+👉 ![demo](https://tenue-style.vercel.app/)
 
 ---
 
 ## 📸 Preview  
-![Preview](https://via.placeholder.com/1200x600?text=Tenue+Style+Preview)
+![Preview]()
 
 ---
 
